@@ -1,6 +1,6 @@
 # Pre–Dec 2, 2026 sprint (public)
 
-Competition deadline: **2026-12-02 23:59 UTC**. This page is the public sprint checklist for NoiseGate. Live design SoT remains the [wiki](https://github.com/khaosans/noisegate-gemma4-factory/wiki/Home), [Submit-Policy](https://github.com/khaosans/noisegate-gemma4-factory/wiki/Submit-Policy), and [Architecture](https://github.com/khaosans/noisegate-gemma4-factory/wiki/Architecture).
+**Status:** historical — competition closed **2026-12-02**. **Result:** Competition Bronze Medalist — **544th of 7,142** teams (awarded **2026-12-02**). Capstone SemVer stays **beta** (not GA). Live design SoT remains the [wiki](https://github.com/khaosans/noisegate-gemma4-factory/wiki/Home), [Submit-Policy](https://github.com/khaosans/noisegate-gemma4-factory/wiki/Submit-Policy), and [Architecture](https://github.com/khaosans/noisegate-gemma4-factory/wiki/Architecture).
 
 ## Public surface (OK to publish)
 
@@ -45,12 +45,12 @@ Already on `main` (course / local reference — **not** inside the Kaggle zip un
 - Climb bridge = read-only `docs/scoreboard.json` via `CMU_AGENTIC_AI_ROOT`.
 - Factory wakes use loop v2 (`plan.py`, `history.log`, KEPT14, z-gate). Submit law: **1 / UTC day** + Submit-Policy bars.
 
-## Remaining HITL before Dec 2 23:59 UTC
+## HITL after the close (still human-only)
 
-Human-only (no console auto-click):
+Human-only (no console auto-click). Competition CreateSubmission windows are closed; items below remain for post-competition backlog / any host-allowed follow-up:
 
 1. **Confirm / HOLD V22** — second KEPT14 pair (J1); z-gate logged before any submit slot.
-2. **CreateSubmission** — at most one per UTC day after bars pass; human clicks on authenticated Cowork/Kaggle session.
+2. **CreateSubmission** — only if the host still allows it; at most one per UTC day after bars pass; human clicks on authenticated Cowork/Kaggle session.
 3. **V24 (if screened)** — tool-layer read-budget hypothesis; still one-change + pre-gate discipline; human approve for any full gate / submit.
 4. **Failed-run recovery / overrides** — audited (e.g. past V20-style overrides).
 5. **Beta / GA tags** — SemVer cuts stay human; no silent GA.

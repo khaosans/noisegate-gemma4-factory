@@ -4,12 +4,17 @@
 
 An autonomous **build → evaluate → submit** loop that separates real agent improvements from benchmark noise.
 
-The public notebook that shows **0.22** scored **0.17** when we submitted it. Baseline **V8** fluctuates **8 / 6 / 8** on the same 30 tasks. Host limit is **1 CreateSubmission / UTC day**; quality bars decide who may use the slot — [[Submit-Policy]].
+## Result
+
+**Competition Bronze Medalist** — **544th of 7,142** teams in Google’s [*Gemma 4 Developer Agent*](https://www.kaggle.com/competitions/gemma-4-developer-agent) competition (awarded **2026-12-02**). Competition concluded; Capstone SemVer stays **beta** (not GA). Scored base SoT remains **V8 @ 0.18** — no new public LB claim on this page.
+
+The public notebook that shows **0.22** scored **0.17** when we submitted it. Baseline **V8** fluctuates **8 / 6 / 8** on the same 30 tasks. Host limit was **1 CreateSubmission / UTC day**; quality bars decide who may use the slot — [[Submit-Policy]].
 
 | | |
 |---|---|
 | Authors | Souriya Khaosanga · Adil Shamim |
-| Competition | [Gemma 4 Developer Agent](https://www.kaggle.com/competitions/gemma-4-developer-agent) · deadline 2026-12-02 |
+| Competition | [Gemma 4 Developer Agent](https://www.kaggle.com/competitions/gemma-4-developer-agent) · closed 2026-12-02 |
+| Result | **Bronze** · **544 / 7,142** teams (awarded 2026-12-02) |
 | Best public (base) | **0.18** (V8) |
 | Repo | [noisegate-gemma4-factory](https://github.com/khaosans/noisegate-gemma4-factory) |
 | Video | https://youtu.be/-EiKv_MafOY |
@@ -49,7 +54,7 @@ Full talk track: [[Demo-Script]].
 | Operate | [[Ops-Console]] | Main demo UI screens + deny list |
 | Operate | [[Claude-Cowork-Loop]] | Sat/Sun/Mon Skills + loop v2 ledger |
 | Evidence | [[Requirements-Compliance]] | ADK zip vs LangGraph · HITL · goldens |
-| Evidence | [[Future-Work]] | P0–P4 map · V22 confirm · V24 hypothesis · [pre–Dec 2 sprint](https://github.com/khaosans/noisegate-gemma4-factory/blob/main/docs/sprint-pre-dec2.md) |
+| Evidence | [[Future-Work]] | Post-competition backlog · V22 confirm · V24 hypothesis · [pre–Dec 2 sprint archive](https://github.com/khaosans/noisegate-gemma4-factory/blob/main/docs/sprint-pre-dec2.md) |
 
 Streamlit / local console is **not** the demo path — see [[Local-And-Streamlit]] only if you need that caveat.
 

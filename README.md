@@ -7,7 +7,11 @@ An autonomous **build → evaluate → submit** loop that separates real agent i
 
 **Version `1.0.0-beta.1`** (Capstone beta — not GA) · **Souriya Khaosanga · Adil Shamim** · CMU SCS Agentic AI · Fall 2026 · Kaggle [*Gemma 4 Developer Agent*](https://www.kaggle.com/competitions/gemma-4-developer-agent)
 
-The public notebook that shows **0.22** on the board scored **0.17** when we submitted the same artifact. Locally, baseline **V8** solves **8, then 6, then 8** in-budget on the same 30 tasks. Kaggle allows **one CreateSubmission per UTC day**; NoiseGate still spends ~**30 GPU hours**/week of quota, so trusting a single screen without bars spends the budget promoting luck.
+## Result
+
+**Competition Bronze Medalist** — **544th of 7,142** teams in Google’s *Gemma 4 Developer Agent* competition (awarded **2026-12-02**). Competition concluded; this repo stays on Capstone **beta** SemVer (not GA). Public scored base remains **V8 @ 0.18** — see the gate table below; no new public LB claim here.
+
+The public notebook that shows **0.22** on the board scored **0.17** when we submitted the same artifact. Locally, baseline **V8** solves **8, then 6, then 8** in-budget on the same 30 tasks. Kaggle allowed **one CreateSubmission per UTC day**; NoiseGate still spent ~**30 GPU hours**/week of quota, so trusting a single screen without bars spent the budget promoting luck.
 
 > **Success:** ship a better agent only when evidence beats measured noise, at a known cost.  
 > **Out of scope:** fine-tuning Gemma; changing the competition harness.
@@ -17,7 +21,7 @@ The public notebook that shows **0.22** on the board scored **0.17** when we sub
 | Best public (base) | **0.18** (V8) |
 | V8 noise band (n=3) | mean **7.33** / 30 · ~**±2.5** tasks |
 | Telemetry (N=390) | first edit @ call **16/28** · **62.3%** out-of-budget |
-| Deadline | **2026-12-02** 23:59 UTC |
+| Competition | Closed **2026-12-02** · Bronze · 544 / 7,142 |
 
 **Score SoT:** this repo’s factory base is **V8 @ 0.18**. Sibling climb tip packaging in [`cmu-agentic-ai`](https://github.com/khaosans/cmu-agentic-ai) keeps its own `docs/scoreboard.json` (may show a different tip best, e.g. **0.10**) — do not conflate the two. Climb bridge is read-only.
 
@@ -112,7 +116,7 @@ print(decide([RunSummary.from_results(cand)], V8_HISTORY + [RunSummary.from_resu
 
 ## Future work
 
-**Deadline 2026-12-02 23:59 UTC.** **P0** confirm V22 (second KEPT14 pair). **P1** screen **V24** tool-layer read-budget cap (hypothesis — not shipped; V17 prompt-only failed). CreateSubmission stays HITL. Sprint checklist + public/private surface: [`docs/sprint-pre-dec2.md`](docs/sprint-pre-dec2.md). Priority map: [Future Work wiki](https://github.com/khaosans/noisegate-gemma4-factory/wiki/Future-Work).
+Competition closed **2026-12-02** (Bronze · 544 / 7,142). Post-competition backlog: confirm open gate jobs (e.g. V22 second KEPT14 pair) and screen **V24** tool-layer read-budget cap (hypothesis — not shipped; V17 prompt-only failed). CreateSubmission stays HITL where the host still allows it. Historical sprint checklist: [`docs/sprint-pre-dec2.md`](docs/sprint-pre-dec2.md). Priority map: [Future Work wiki](https://github.com/khaosans/noisegate-gemma4-factory/wiki/Future-Work).
 
 ## What is not in this repo
 

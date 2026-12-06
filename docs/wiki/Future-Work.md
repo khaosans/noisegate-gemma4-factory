@@ -1,14 +1,14 @@
 # Future work
 
-What is next on the NoiseGate climb — ordered by ship risk. None of these expand the competition MVP past the frozen ADK zip path. Cadence context (loop v1 vs v2): [[Architecture]] · [[Claude-Cowork-Loop]].
+What remains on the NoiseGate climb after the competition closed — ordered by ship risk. None of these expand the competition MVP past the frozen ADK zip path. Cadence context (loop v1 vs v2): [[Architecture]] · [[Claude-Cowork-Loop]].
 
-**Deadline:** competition closes **2026-12-02 23:59 UTC**. Public sprint checklist + HITL remaining: [`docs/sprint-pre-dec2.md`](https://github.com/khaosans/noisegate-gemma4-factory/blob/main/docs/sprint-pre-dec2.md).
+**Result:** **Competition Bronze Medalist** — **544th of 7,142** teams in Google’s *Gemma 4 Developer Agent* competition (awarded **2026-12-02**). Competition concluded; Capstone SemVer stays **beta** (not GA). Historical sprint checklist: [`docs/sprint-pre-dec2.md`](https://github.com/khaosans/noisegate-gemma4-factory/blob/main/docs/sprint-pre-dec2.md).
 
 ## Priority map
 
 ```mermaid
 flowchart TB
-  subgraph Now["Now · loop v2 live"]
+  subgraph Now["Now · post-competition"]
     direction LR
     J1["Confirm V22<br/>second KEPT14 pair"] --> Dec{"z-gate"}
     Dec -->|pass| S1["Queue submit S1<br/>human CreateSubmission"]
@@ -40,11 +40,12 @@ flowchart TB
   style Later fill:#F0F9FF,stroke:#0284C7,color:#075985
 ```
 
-*Insight.* Finish open confirm jobs before inventing new hypotheses. CreateSubmission stays human; slot law is [[Submit-Policy]] (1 / UTC day + bars).
+*Insight.* Finish open confirm jobs before inventing new hypotheses. CreateSubmission stays human where the host still allows it; slot law is [[Submit-Policy]] (1 / UTC day + bars).
 
 | Priority | Item | Status |
 |---|---|---|
-| **P0** | Confirm V22 (job J1 = V8 vs V22, KEPT14 × 2) | In flight / next wake |
+| Done | Competition result | **Bronze** · **544 / 7,142** (awarded 2026-12-02) |
+| **P0** | Confirm V22 (job J1 = V8 vs V22, KEPT14 × 2) | Open / post-deadline backlog |
 | **P1** | Build + screen **V24** (tool-layer read-budget cap) | Queued hypothesis — not shipped |
 | **P2** | More decisive gate↔LB calibration points | Partial (see [[Requirements-Compliance]]) |
 | **P3** | Draft `record_score` from COMPLETE Kaggle rows | Not started |
@@ -87,6 +88,7 @@ flowchart TB
 
 | Item | Where |
 |---|---|
+| Competition Bronze (544 / 7,142 · awarded 2026-12-02) | [[Home]] · [README Result](https://github.com/khaosans/noisegate-gemma4-factory#result) |
 | Claude Ops Console as **main** demo UI | [[Ops-Console]] |
 | Ollama + climb/Kaggle read-only bridge | PRs [#3](https://github.com/khaosans/noisegate-gemma4-factory/pull/3), [#4](https://github.com/khaosans/noisegate-gemma4-factory/pull/4) |
 | Loop v2 event-driven ledger (KEPT14, z-gate, `history.log`) | [[Architecture]] · [[Claude-Cowork-Loop]] · `factory/state-and-artifacts.md` |
@@ -105,6 +107,7 @@ If graders need a non-competition narrative: LangSmith (or AgentOps) traces + on
 - Treating Ops Console numbers as live inventable scores (replay only)
 - Expanding MVP past the frozen ADK ship path
 - Publishing tuned prompt sweeps, ensemble weights, or leakage finds on this public surface (private sibling `cmu-agentic-ai` only)
+- Cutting a GA SemVer tag without an explicit human decision
 
 ## Blocked imports (do not invent)
 
