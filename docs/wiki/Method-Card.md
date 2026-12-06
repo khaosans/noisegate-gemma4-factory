@@ -33,6 +33,7 @@ flowchart LR
 
 | Claim | Where |
 |-------|--------|
+| Competition **Bronze** · **544 / 7,142** teams (awarded 2026-12-02); no new public LB claim beyond V8 **0.18** | [README Result](https://github.com/khaosans/noisegate-gemma4-factory#result) · [[Home]] |
 | V8 base public **0.18**; HOLDs V14/V16–V19/V21/V23; V20 LB 0.13; V22 confirming; V24 queued | [README results](https://github.com/khaosans/noisegate-gemma4-factory#results-that-matter-for-shipping) · `results/` |
 | Noise band chart + 4-tier trajectory rubric | [[Trajectory-Eval-Rubric]] |
 | Calibration: local vs LB agree/disagree | [[Architecture]] · `results/README.md` |

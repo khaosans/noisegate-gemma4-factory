@@ -32,7 +32,7 @@ From [`factory/runbook.md`](https://github.com/khaosans/noisegate-gemma4-factory
 | **Mon** | Apply decision rule / z-gate; on pass ask a human to CreateSubmission (**1 / UTC day**) |
 | Other wakes | Status only: record scores, refresh dashboards |
 
-Submit **cadence and bars** (not the old ISO-week factory caps): [[Submit-Policy]]. Final deadline **2026-12-02**.
+Submit **cadence and bars** (not the old ISO-week factory caps): [[Submit-Policy]]. Competition closed **2026-12-02** (**Bronze** · **544 / 7,142**); see [[Home]] Result.
 
 ### After — loop v2 (live since 2026-11-20)
 

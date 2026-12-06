@@ -1,12 +1,15 @@
 # Climb runbook (sanitized)
 
-Owners: Souriya Khaosanga, Adil Shamim. Final deadline 2026-12-02 23:59 UTC.
-Kaggle allows one submission per UTC day; scoring takes ~1.5 days.
+Owners: Souriya Khaosanga, Adil Shamim. Final deadline 2026-12-02
+(competition closed; **Bronze** · **544 / 7,142** teams). Capstone SemVer stays beta (not GA).
+Kaggle allowed one submission per UTC day; scoring took ~1.5 days.
 
 **Goal:** climb from the best scored config (V8, 0.18). At most **one CreateSubmission per UTC day**
-(Kaggle), and only when the candidate clears the current quality bars (`docs/wiki/Submit-Policy.md`).
+(Kaggle, when the host still allows it), and only when the candidate clears the current quality bars
+(`docs/wiki/Submit-Policy.md`).
 
-## Current state (2026-11-21) — read first on every wake
+## Current state (2026-12-02) — read first on every wake
+- **Result:** Competition Bronze Medalist — 544th of 7,142 teams (awarded 2026-12-02). No new public LB claim beyond V8.
 - Base: **V8 @ 0.18** (best scored). V8–V23 evaluated; scored: V11 0.15, V12 0.15, V15 0.17, V20 0.13.
 - **Submit policy (live):** host **1 / UTC day** only — no factory 36 h gap, 3-per-week cap, or
   wait-for-score lock. V8-derived prompt/sampling/budget tips: **5-task** screen; **7-task safety**
